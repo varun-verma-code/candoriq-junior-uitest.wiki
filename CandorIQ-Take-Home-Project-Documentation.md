@@ -1,5 +1,6 @@
 ## Summary 
-Source: https://github.com/varun-verma-code/candoriq-junior-uitest/tree/beta 
+Source: https://github.com/varun-verma-code/candoriq-junior-uitest/tree/beta  
+Demo on YouTube: https://www.youtube.com/watch?v=bjsNK1y9KKI
 
 - Every **task** was broken down into it’s **own branch**, e.g. task-01 has changes for the first task. Select the appropriate branch to view changes done for the respective task.
 - task-06 was created to add NFR’s, e.g. design and style improvements, bug fixes, etc.
