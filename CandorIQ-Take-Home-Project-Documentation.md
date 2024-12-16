@@ -71,7 +71,14 @@ The following NFR’s were identified and implemented within the application
 2. **Sidebar overlapping table data**
     - When the sidebar was made visible, it overlapped the table data and making some part of the data invisible to the user
     - Upon debugging, it was discovered that the table’s relative viewport property was causing the issue. Removing the property and allowing the table’s parent container to stretch out across the available width and height of the screen resolved the issue and create a better UX
-    - All data within the table is now visible, irrespective of the sidebar, whether it’s visible or hidden
+    - All data within the table is now visible, irrespective of the sidebar, whether it’s visible or hidden  
+There were 2 design approaches that I considered.  
+        - Full page table with scrollbar  
+![full-screen](https://github.com/user-attachments/assets/985a71a2-6878-48a2-bf98-f7f8b03e8c8c)  
+        - 80% of viewport height  
+![vh-relative](https://github.com/user-attachments/assets/0fb621a0-49bc-4992-9fc0-eac59b74a33a)  
+    I decided to pick the latter, because it gave me the option to add pagination at the bottom, if the content grew over time.
+
 3. **Reduce overhead of setting enableSorting for each field**
     1. By introducing the sorting on tables, all the columns were sortable by default unless disabled
     2. The columns in the Jobs page were also sortable, even though they weren’t explicitly called out in the functional requirements
